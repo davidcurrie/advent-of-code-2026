@@ -1,0 +1,4 @@
+/target
+# Puzzle inputs and your session cookie must not be shared
+/inputs/*.txt
+.session
